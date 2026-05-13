@@ -1,0 +1,6 @@
+{
+  "name": "arXiv Code Architect",
+  "description": "Transform research papers into executable Python code using AI-powered methodology extraction.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["PDF analysis", "Code generation", "Research methodology extraction"]
+}
